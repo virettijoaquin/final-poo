@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Final POO (15841) — Plataforma de Estudio por UVAs | UADE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:8px;">
+        <div class="brand-badge" style="margin-bottom:0;">🎓 UADE · Cód. 15841</div>
+        <button type="button" class="action-btn sidebar-close-btn" id="sidebar-close-btn" aria-label="Cerrar menú">✕</button>
+      </div>
+      <h1 style="margin-top:6px;">Final POO — Estudio Intensivo</h1>
+      <p>Al Grano · Cuentito · Técnica · Código · Relaciones · Glosario</p>
+    </div>
+
+    <div class="global-progress">
+      <div class="progress-row">
+        <span>Dominio para el Final</span>
+        <span id="progress-label">0/0 temas (0%)</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </div>
+
+    <div class="nav-section-label">Vistas Rápidas y Examen</div>
+    <ul class="nav-list" id="tool-nav-list"></ul>
+
+    <div class="nav-section-label">Desarrollo Completo por UVAs</div>
+    <ul class="nav-list" id="uva-nav-list"></ul>
+  </aside>
+
+  <div class="main-wrapper">
+    <header class="topbar">
+      <div style="display:flex; align-items:center; gap:8px; flex:1; min-width:0;">
+        <button type="button" class="action-btn mobile-menu-btn" id="mobile-menu-btn">☰ Menú</button>
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input
+            type="search"
+            id="global-search"
+            placeholder="Buscar concepto, relación, V/F..."
+            autocomplete="off"
+          />
+        </div>
+      </div>
+
+      <div class="toolbar-controls">
+        <div id="study-mode-chips" style="display:flex; gap:6px; flex-wrap:wrap;"></div>
+        <button type="button" class="action-btn" id="theme-toggle-btn">☀️ Claro</button>
+      </div>
+    </header>
+
+    <main class="content-area" id="content-area"></main>
+  </div>
+
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Navegación móvil"></nav>
+
+  <!-- Scripts planos (funcionan directo abriendo index.html y en servidor local) -->
+  <script src="data/roadmap.js"></script>
+  <script src="data/uva1.js"></script>
+  <script src="data/uva2.js"></script>
+  <script src="data/uva3.js"></script>
+  <script src="data/uva4.js"></script>
+  <script src="data/uva5.js"></script>
+  <script src="data/uva6.js"></script>
+  <script src="data/tpo.js"></script>
+  <script src="data/adelantado.js"></script>
+  <script src="data/resumen.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
